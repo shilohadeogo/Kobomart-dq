@@ -1,6 +1,7 @@
 # Data tmp files from data_raw
 data_raw/*.csv
 data_raw/*.xlsx
+data_raw/
 .env
 
 # Byte-compiled / optimized / DLL files
@@ -223,3 +224,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+data_raw/
